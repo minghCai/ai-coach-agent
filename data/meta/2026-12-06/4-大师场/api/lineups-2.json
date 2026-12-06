@@ -1,0 +1,1615 @@
+{
+  "code": 1,
+  "message": "",
+  "data": {
+    "sampleCount": 87744,
+    "groupingMode": "rosterSimilarity",
+    "statisticsScope": "allPlayers",
+    "total": 29,
+    "pageSize": 20,
+    "page": 2,
+    "lineups": [
+      {
+        "groupingMode": "rosterSimilarity",
+        "recommendedUnits": [
+          {
+            "avgLevel": 738.0324,
+            "recommendationCount": 5,
+            "appearanceRate": 1,
+            "threeItemRate": 0.9583,
+            "itemIds": [
+              "643402",
+              "643501",
+              "643705"
+            ],
+            "count": 216,
+            "heroId": "5271",
+            "awakenedRate": 1,
+            "recommendationType": "three_item"
+          },
+          {
+            "avgLevel": 530.7135,
+            "recommendationCount": 7,
+            "appearanceRate": 0.8565,
+            "threeItemRate": 0.6703,
+            "itemIds": [
+              "643207",
+              "643402",
+              "643705"
+            ],
+            "count": 185,
+            "heroId": "5041",
+            "awakenedRate": 0.9514,
+            "recommendationType": "three_item"
+          },
+          {
+            "avgLevel": 386.5787,
+            "recommendationCount": 9,
+            "appearanceRate": 1,
+            "threeItemRate": 0.3472,
+            "itemIds": [
+              "643803"
+            ],
+            "count": 216,
+            "heroId": "1771",
+            "awakenedRate": 0.8657,
+            "recommendationType": "single_item"
+          },
+          {
+            "avgLevel": 331.3981,
+            "recommendationCount": 12,
+            "appearanceRate": 1,
+            "threeItemRate": 0.1157,
+            "itemIds": [
+              "643501"
+            ],
+            "count": 216,
+            "heroId": "5251",
+            "awakenedRate": 0.8148,
+            "recommendationType": "single_item"
+          },
+          {
+            "avgLevel": 354.3194,
+            "recommendationCount": 0,
+            "appearanceRate": 1,
+            "threeItemRate": 0.1991,
+            "itemIds": [],
+            "count": 216,
+            "heroId": "1121",
+            "awakenedRate": 0.6898,
+            "recommendationType": "none"
+          },
+          {
+            "avgLevel": 349.037,
+            "recommendationCount": 0,
+            "appearanceRate": 1,
+            "threeItemRate": 0.0231,
+            "itemIds": [],
+            "count": 216,
+            "heroId": "5231",
+            "awakenedRate": 0.6852,
+            "recommendationType": "none"
+          },
+          {
+            "avgLevel": 383.2012,
+            "recommendationCount": 0,
+            "appearanceRate": 0.7824,
+            "threeItemRate": 0.2485,
+            "itemIds": [],
+            "count": 169,
+            "heroId": "1131",
+            "awakenedRate": 0.6627,
+            "recommendationType": "none"
+          },
+          {
+            "avgLevel": 376.4082,
+            "recommendationCount": 0,
+            "appearanceRate": 0.6806,
+            "threeItemRate": 0.0476,
+            "itemIds": [],
+            "count": 147,
+            "heroId": "1211",
+            "awakenedRate": 0.7551,
+            "recommendationType": "none"
+          }
+        ],
+        "appearanceRate": 0.0148,
+        "avgPlacement": 3.5648,
+        "commanders": [
+          {
+            "appearanceRate": 0.1898,
+            "name": "嬴律",
+            "count": 41,
+            "id": "43"
+          },
+          {
+            "appearanceRate": 0.125,
+            "name": "常小娥",
+            "count": 27,
+            "id": "24"
+          },
+          {
+            "appearanceRate": 0.1204,
+            "name": "白歌",
+            "count": 26,
+            "id": "33"
+          }
+        ],
+        "coreHeroes": [
+          {
+            "id": "5271"
+          },
+          {
+            "id": "5041"
+          },
+          {
+            "id": "1771"
+          },
+          {
+            "id": "1131"
+          },
+          {
+            "id": "1211"
+          },
+          {
+            "id": "1121"
+          },
+          {
+            "id": "5231"
+          },
+          {
+            "id": "5251"
+          }
+        ],
+        "count": 216,
+        "lineupCode": "",
+        "rosterKey": "8|1121|1131|1211|1771|5041|5231|5251|5271",
+        "lineupSize": 8,
+        "mostUsedInitialPack": {
+          "appearanceRate": 0.6714,
+          "count": 143,
+          "id": "139"
+        },
+        "top3Rate": 0.4259,
+        "variantCount": 6,
+        "statisticsScope": "allPlayers",
+        "heroes": [
+          {
+            "name": "鲁班七号",
+            "id": "1121"
+          },
+          {
+            "name": "庄周",
+            "id": "1131"
+          },
+          {
+            "name": "芈月",
+            "id": "1211"
+          },
+          {
+            "name": "苍",
+            "id": "1771"
+          },
+          {
+            "name": "米莱狄",
+            "id": "5041"
+          },
+          {
+            "name": "西施",
+            "id": "5231"
+          },
+          {
+            "name": "鲁班大师",
+            "id": "5251"
+          },
+          {
+            "name": "蒙恬",
+            "id": "5271"
+          }
+        ],
+        "lineupKey": "8|1121|1131|1211|1771|5041|5231|5251|5271",
+        "rosterCount": 69,
+        "firstRate": 0.0463
+      },
+      {
+        "groupingMode": "rosterSimilarity",
+        "recommendedUnits": [
+          {
+            "avgLevel": 449.4143,
+            "recommendationCount": 3,
+            "appearanceRate": 1,
+            "threeItemRate": 0.5048,
+            "itemIds": [
+              "643103",
+              "643604",
+              "643803"
+            ],
+            "count": 210,
+            "heroId": "1541",
+            "awakenedRate": 0.7667,
+            "recommendationType": "three_item"
+          },
+          {
+            "avgLevel": 905.2458,
+            "recommendationCount": 2,
+            "appearanceRate": 0.5619,
+            "threeItemRate": 0.7712,
+            "itemIds": [
+              "641004",
+              "643801",
+              "810251"
+            ],
+            "count": 118,
+            "heroId": "3121",
+            "awakenedRate": 0.9915,
+            "recommendationType": "three_item"
+          },
+          {
+            "avgLevel": 293.6524,
+            "recommendationCount": 12,
+            "appearanceRate": 1,
+            "threeItemRate": 0.0381,
+            "itemIds": [
+              "643208"
+            ],
+            "count": 210,
+            "heroId": "1751",
+            "awakenedRate": 0.9,
+            "recommendationType": "single_item"
+          },
+          {
+            "avgLevel": 280.6714,
+            "recommendationCount": 7,
+            "appearanceRate": 1,
+            "threeItemRate": 0.0286,
+            "itemIds": [
+              "643403"
+            ],
+            "count": 210,
+            "heroId": "5131",
+            "awakenedRate": 0.819,
+            "recommendationType": "single_item"
+          },
+          {
+            "avgLevel": 345.8667,
+            "recommendationCount": 0,
+            "appearanceRate": 1,
+            "threeItemRate": 0.0524,
+            "itemIds": [],
+            "count": 210,
+            "heroId": "1441",
+            "awakenedRate": 0.8762,
+            "recommendationType": "none"
+          },
+          {
+            "avgLevel": 318.2179,
+            "recommendationCount": 0,
+            "appearanceRate": 0.8524,
+            "threeItemRate": 0.0559,
+            "itemIds": [],
+            "count": 179,
+            "heroId": "1931",
+            "awakenedRate": 0.7709,
+            "recommendationType": "none"
+          },
+          {
+            "avgLevel": 408.1732,
+            "recommendationCount": 0,
+            "appearanceRate": 0.6048,
+            "threeItemRate": 0.3228,
+            "itemIds": [],
+            "count": 127,
+            "heroId": "1311",
+            "awakenedRate": 0.8268,
+            "recommendationType": "none"
+          },
+          {
+            "avgLevel": 236.2203,
+            "recommendationCount": 0,
+            "appearanceRate": 0.5619,
+            "threeItemRate": 0.0508,
+            "itemIds": [],
+            "count": 118,
+            "heroId": "1731",
+            "awakenedRate": 0.8305,
+            "recommendationType": "none"
+          }
+        ],
+        "appearanceRate": 0.0144,
+        "avgPlacement": 3,
+        "commanders": [
+          {
+            "appearanceRate": 0.1476,
+            "name": "嬴律",
+            "count": 31,
+            "id": "43"
+          },
+          {
+            "appearanceRate": 0.1238,
+            "name": "常小娥",
+            "count": 26,
+            "id": "24"
+          },
+          {
+            "appearanceRate": 0.119,
+            "name": "白歌",
+            "count": 25,
+            "id": "33"
+          }
+        ],
+        "coreHeroes": [
+          {
+            "id": "1541"
+          },
+          {
+            "id": "1311"
+          },
+          {
+            "id": "1441"
+          },
+          {
+            "id": "1931"
+          },
+          {
+            "id": "1751"
+          },
+          {
+            "id": "5131"
+          }
+        ],
+        "count": 210,
+        "lineupCode": "",
+        "rosterKey": "8|1311|1441|1541|1731|1751|1931|3121|5131",
+        "lineupSize": 8,
+        "mostUsedInitialPack": {
+          "appearanceRate": 0.5436,
+          "count": 106,
+          "id": "103"
+        },
+        "top3Rate": 0.6095,
+        "variantCount": 6,
+        "statisticsScope": "allPlayers",
+        "heroes": [
+          {
+            "name": "李白",
+            "id": "1311"
+          },
+          {
+            "name": "程咬金",
+            "id": "1441"
+          },
+          {
+            "name": "花木兰",
+            "id": "1541"
+          },
+          {
+            "name": "李元芳",
+            "id": "1731"
+          },
+          {
+            "name": "钟馗",
+            "id": "1751"
+          },
+          {
+            "name": "铠",
+            "id": "1931"
+          },
+          {
+            "name": "沈梦溪",
+            "id": "3121"
+          },
+          {
+            "name": "上官婉儿",
+            "id": "5131"
+          }
+        ],
+        "lineupKey": "8|1311|1441|1541|1731|1751|1931|3121|5131",
+        "rosterCount": 35,
+        "firstRate": 0.1857
+      },
+      {
+        "groupingMode": "rosterSimilarity",
+        "recommendedUnits": [
+          {
+            "avgLevel": 375.3035,
+            "recommendationCount": 8,
+            "appearanceRate": 1,
+            "threeItemRate": 0.4229,
+            "itemIds": [
+              "643202",
+              "643402",
+              "643803"
+            ],
+            "count": 201,
+            "heroId": "1421",
+            "awakenedRate": 0.7512,
+            "recommendationType": "three_item"
+          },
+          {
+            "avgLevel": 343.9944,
+            "recommendationCount": 6,
+            "appearanceRate": 0.8905,
+            "threeItemRate": 0.4413,
+            "itemIds": [
+              "643402",
+              "643705",
+              "643802"
+            ],
+            "count": 179,
+            "heroId": "5631",
+            "awakenedRate": 0.5922,
+            "recommendationType": "three_item"
+          },
+          {
+            "avgLevel": 305.4527,
+            "recommendationCount": 13,
+            "appearanceRate": 1,
+            "threeItemRate": 0.0597,
+            "itemIds": [
+              "643301"
+            ],
+            "count": 201,
+            "heroId": "5141",
+            "awakenedRate": 0.6965,
+            "recommendationType": "single_item"
+          },
+          {
+            "avgLevel": 338.3846,
+            "recommendationCount": 17,
+            "appearanceRate": 0.9055,
+            "threeItemRate": 0.1429,
+            "itemIds": [
+              "643502"
+            ],
+            "count": 182,
+            "heroId": "1831",
+            "awakenedRate": 0.6758,
+            "recommendationType": "single_item"
+          },
+          {
+            "avgLevel": 310.5224,
+            "recommendationCount": 0,
+            "appearanceRate": 1,
+            "threeItemRate": 0.0746,
+            "itemIds": [],
+            "count": 201,
+            "heroId": "1591",
+            "awakenedRate": 0.6866,
+            "recommendationType": "none"
+          },
+          {
+            "avgLevel": 293.4912,
+            "recommendationCount": 0,
+            "appearanceRate": 0.8507,
+            "threeItemRate": 0.0526,
+            "itemIds": [],
+            "count": 171,
+            "heroId": "5041",
+            "awakenedRate": 0.5965,
+            "recommendationType": "none"
+          },
+          {
+            "avgLevel": 499.7558,
+            "recommendationCount": 0,
+            "appearanceRate": 0.4279,
+            "threeItemRate": 0.0116,
+            "itemIds": [],
+            "count": 86,
+            "heroId": "5031",
+            "awakenedRate": 0.7209,
+            "recommendationType": "none"
+          }
+        ],
+        "appearanceRate": 0.0137,
+        "avgPlacement": 4.194,
+        "commanders": [
+          {
+            "appearanceRate": 0.204,
+            "name": "嬴律",
+            "count": 41,
+            "id": "43"
+          },
+          {
+            "appearanceRate": 0.1095,
+            "name": "常小娥",
+            "count": 22,
+            "id": "24"
+          },
+          {
+            "appearanceRate": 0.1045,
+            "name": "白歌",
+            "count": 21,
+            "id": "33"
+          }
+        ],
+        "coreHeroes": [
+          {
+            "id": "1421"
+          },
+          {
+            "id": "5631"
+          },
+          {
+            "id": "1831"
+          },
+          {
+            "id": "1591"
+          },
+          {
+            "id": "5141"
+          },
+          {
+            "id": "5041"
+          }
+        ],
+        "count": 201,
+        "lineupCode": "75489759077159936",
+        "rosterKey": "7|1421|1591|1831|5031|5041|5141|5631",
+        "lineupSize": 7,
+        "mostUsedInitialPack": {
+          "appearanceRate": 0.6302,
+          "count": 121,
+          "id": "126"
+        },
+        "top3Rate": 0.2935,
+        "variantCount": 7,
+        "statisticsScope": "allPlayers",
+        "heroes": [
+          {
+            "name": "安琪拉",
+            "id": "1421"
+          },
+          {
+            "name": "朵莉亚",
+            "id": "1591"
+          },
+          {
+            "name": "雅典娜",
+            "id": "1831"
+          },
+          {
+            "name": "狂铁",
+            "id": "5031"
+          },
+          {
+            "name": "米莱狄",
+            "id": "5041"
+          },
+          {
+            "name": "亚连",
+            "id": "5141"
+          },
+          {
+            "name": "海诺",
+            "id": "5631"
+          }
+        ],
+        "lineupKey": "7|1421|1591|1831|5031|5041|5141|5631",
+        "rosterCount": 32,
+        "firstRate": 0.1393
+      },
+      {
+        "groupingMode": "rosterSimilarity",
+        "recommendedUnits": [
+          {
+            "avgLevel": 21.8434,
+            "recommendationCount": 1,
+            "appearanceRate": 1,
+            "threeItemRate": 0.0152,
+            "itemIds": [
+              "641010",
+              "643704",
+              "644110"
+            ],
+            "count": 198,
+            "heroId": "1671",
+            "awakenedRate": 0.0556,
+            "recommendationType": "three_item"
+          },
+          {
+            "avgLevel": 15.9697,
+            "recommendationCount": 1,
+            "appearanceRate": 1,
+            "threeItemRate": 0.0303,
+            "itemIds": [
+              "641010",
+              "643301",
+              "643703"
+            ],
+            "count": 198,
+            "heroId": "5021",
+            "awakenedRate": 0.4141,
+            "recommendationType": "three_item"
+          },
+          {
+            "avgLevel": 11.1263,
+            "recommendationCount": 4,
+            "appearanceRate": 1,
+            "threeItemRate": 0,
+            "itemIds": [
+              "643501"
+            ],
+            "count": 198,
+            "heroId": "1161",
+            "awakenedRate": 0.1364,
+            "recommendationType": "single_item"
+          }
+        ],
+        "appearanceRate": 0.0135,
+        "avgPlacement": 5.4545,
+        "commanders": [
+          {
+            "appearanceRate": 0.1667,
+            "name": "嬴律",
+            "count": 33,
+            "id": "43"
+          },
+          {
+            "appearanceRate": 0.1111,
+            "name": "常小娥",
+            "count": 22,
+            "id": "24"
+          },
+          {
+            "appearanceRate": 0.101,
+            "name": "镜",
+            "count": 20,
+            "id": "21"
+          }
+        ],
+        "coreHeroes": [
+          {
+            "id": "1671"
+          },
+          {
+            "id": "5021"
+          },
+          {
+            "id": "1161"
+          }
+        ],
+        "count": 198,
+        "lineupCode": "",
+        "rosterKey": "3|1161|1671|5021",
+        "lineupSize": 3,
+        "mostUsedInitialPack": {
+          "appearanceRate": 0.5541,
+          "count": 87,
+          "id": "122"
+        },
+        "top3Rate": 0.0051,
+        "variantCount": 2,
+        "statisticsScope": "allPlayers",
+        "heroes": [
+          {
+            "name": "阿轲",
+            "id": "1161"
+          },
+          {
+            "name": "孙悟空",
+            "id": "1671"
+          },
+          {
+            "name": "裴擒虎",
+            "id": "5021"
+          }
+        ],
+        "lineupKey": "3|1161|1671|5021",
+        "rosterCount": 85,
+        "firstRate": 0
+      },
+      {
+        "groupingMode": "rosterSimilarity",
+        "recommendedUnits": [
+          {
+            "avgLevel": 557.4021,
+            "recommendationCount": 5,
+            "appearanceRate": 1,
+            "threeItemRate": 0.3915,
+            "itemIds": [
+              "643304",
+              "643703",
+              "643803"
+            ],
+            "count": 189,
+            "heroId": "1671",
+            "awakenedRate": 0.9048,
+            "recommendationType": "three_item"
+          },
+          {
+            "avgLevel": 541.6125,
+            "recommendationCount": 7,
+            "appearanceRate": 0.8466,
+            "threeItemRate": 0.5938,
+            "itemIds": [
+              "641015",
+              "643205",
+              "643803"
+            ],
+            "count": 160,
+            "heroId": "1991",
+            "awakenedRate": 0.85,
+            "recommendationType": "three_item"
+          },
+          {
+            "avgLevel": 561.775,
+            "recommendationCount": 4,
+            "appearanceRate": 0.8466,
+            "threeItemRate": 0.4875,
+            "itemIds": [
+              "643502",
+              "643604",
+              "643804"
+            ],
+            "count": 160,
+            "heroId": "5111",
+            "awakenedRate": 0.8938,
+            "recommendationType": "three_item"
+          },
+          {
+            "avgLevel": 374.381,
+            "recommendationCount": 16,
+            "appearanceRate": 0.8889,
+            "threeItemRate": 0.244,
+            "itemIds": [
+              "643502"
+            ],
+            "count": 168,
+            "heroId": "5211",
+            "awakenedRate": 0.4226,
+            "recommendationType": "single_item"
+          },
+          {
+            "avgLevel": 472.728,
+            "recommendationCount": 7,
+            "appearanceRate": 0.6614,
+            "threeItemRate": 0.344,
+            "itemIds": [
+              "643402"
+            ],
+            "count": 125,
+            "heroId": "1481",
+            "awakenedRate": 0.464,
+            "recommendationType": "single_item"
+          },
+          {
+            "avgLevel": 196.6614,
+            "recommendationCount": 0,
+            "appearanceRate": 1,
+            "threeItemRate": 0.0159,
+            "itemIds": [],
+            "count": 189,
+            "heroId": "1861",
+            "awakenedRate": 0.2593,
+            "recommendationType": "none"
+          },
+          {
+            "avgLevel": 597.9524,
+            "recommendationCount": 0,
+            "appearanceRate": 1,
+            "threeItemRate": 0.381,
+            "itemIds": [],
+            "count": 189,
+            "heroId": "5021",
+            "awakenedRate": 0.8201,
+            "recommendationType": "none"
+          },
+          {
+            "avgLevel": 353.5069,
+            "recommendationCount": 0,
+            "appearanceRate": 0.7619,
+            "threeItemRate": 0.1111,
+            "itemIds": [],
+            "count": 144,
+            "heroId": "1161",
+            "awakenedRate": 0.7292,
+            "recommendationType": "none"
+          }
+        ],
+        "appearanceRate": 0.0129,
+        "avgPlacement": 3.4497,
+        "commanders": [
+          {
+            "appearanceRate": 0.2063,
+            "name": "嬴律",
+            "count": 39,
+            "id": "43"
+          },
+          {
+            "appearanceRate": 0.164,
+            "name": "常小娥",
+            "count": 31,
+            "id": "24"
+          },
+          {
+            "appearanceRate": 0.0794,
+            "name": "白歌",
+            "count": 15,
+            "id": "33"
+          }
+        ],
+        "coreHeroes": [
+          {
+            "id": "5021"
+          },
+          {
+            "id": "5111"
+          },
+          {
+            "id": "1671"
+          },
+          {
+            "id": "1991"
+          },
+          {
+            "id": "1481"
+          },
+          {
+            "id": "5211"
+          },
+          {
+            "id": "1161"
+          },
+          {
+            "id": "1861"
+          }
+        ],
+        "count": 189,
+        "lineupCode": "",
+        "rosterKey": "8|1161|1481|1671|1861|1991|5021|5111|5211",
+        "lineupSize": 8,
+        "mostUsedInitialPack": {
+          "appearanceRate": 0.4317,
+          "count": 79,
+          "id": "137"
+        },
+        "top3Rate": 0.4656,
+        "variantCount": 4,
+        "statisticsScope": "allPlayers",
+        "heroes": [
+          {
+            "name": "阿轲",
+            "id": "1161"
+          },
+          {
+            "name": "姜子牙",
+            "id": "1481"
+          },
+          {
+            "name": "孙悟空",
+            "id": "1671"
+          },
+          {
+            "name": "太乙真人",
+            "id": "1861"
+          },
+          {
+            "name": "公孙离",
+            "id": "1991"
+          },
+          {
+            "name": "裴擒虎",
+            "id": "5021"
+          },
+          {
+            "name": "猪八戒",
+            "id": "5111"
+          },
+          {
+            "name": "海月",
+            "id": "5211"
+          }
+        ],
+        "lineupKey": "8|1161|1481|1671|1861|1991|5021|5111|5211",
+        "rosterCount": 51,
+        "firstRate": 0.1217
+      },
+      {
+        "groupingMode": "rosterSimilarity",
+        "recommendedUnits": [
+          {
+            "avgLevel": 365.6205,
+            "recommendationCount": 5,
+            "appearanceRate": 0.8925,
+            "threeItemRate": 0.5361,
+            "itemIds": [
+              "643501",
+              "643502",
+              "643504"
+            ],
+            "count": 166,
+            "heroId": "1871",
+            "awakenedRate": 0.747,
+            "recommendationType": "three_item"
+          },
+          {
+            "avgLevel": 413.7133,
+            "recommendationCount": 3,
+            "appearanceRate": 0.8065,
+            "threeItemRate": 0.4467,
+            "itemIds": [
+              "643302",
+              "643304",
+              "643803"
+            ],
+            "count": 150,
+            "heroId": "1741",
+            "awakenedRate": 0.9933,
+            "recommendationType": "three_item"
+          },
+          {
+            "avgLevel": 401.8067,
+            "recommendationCount": 9,
+            "appearanceRate": 0.8065,
+            "threeItemRate": 0.7133,
+            "itemIds": [
+              "641015",
+              "643703",
+              "643803"
+            ],
+            "count": 150,
+            "heroId": "1991",
+            "awakenedRate": 0.8733,
+            "recommendationType": "three_item"
+          },
+          {
+            "avgLevel": 263.3172,
+            "recommendationCount": 73,
+            "appearanceRate": 1,
+            "threeItemRate": 0.0484,
+            "itemIds": [
+              "42101"
+            ],
+            "count": 186,
+            "heroId": "1891",
+            "awakenedRate": 0.5645,
+            "recommendationType": "single_item"
+          },
+          {
+            "avgLevel": 282.2849,
+            "recommendationCount": 39,
+            "appearanceRate": 1,
+            "threeItemRate": 0.0591,
+            "itemIds": [
+              "42101"
+            ],
+            "count": 186,
+            "heroId": "5771",
+            "awakenedRate": 0.8387,
+            "recommendationType": "single_item"
+          },
+          {
+            "avgLevel": 278.3602,
+            "recommendationCount": 0,
+            "appearanceRate": 1,
+            "threeItemRate": 0.172,
+            "itemIds": [],
+            "count": 186,
+            "heroId": "5051",
+            "awakenedRate": 0.672,
+            "recommendationType": "none"
+          },
+          {
+            "avgLevel": 259.5542,
+            "recommendationCount": 0,
+            "appearanceRate": 0.8925,
+            "threeItemRate": 0.1807,
+            "itemIds": [],
+            "count": 166,
+            "heroId": "5171",
+            "awakenedRate": 0.6205,
+            "recommendationType": "none"
+          }
+        ],
+        "appearanceRate": 0.0127,
+        "avgPlacement": 4.172,
+        "commanders": [
+          {
+            "appearanceRate": 0.1452,
+            "name": "白歌",
+            "count": 27,
+            "id": "33"
+          },
+          {
+            "appearanceRate": 0.1344,
+            "name": "常小娥",
+            "count": 25,
+            "id": "24"
+          },
+          {
+            "appearanceRate": 0.1344,
+            "name": "嬴律",
+            "count": 25,
+            "id": "43"
+          }
+        ],
+        "coreHeroes": [
+          {
+            "id": "1741"
+          },
+          {
+            "id": "1991"
+          },
+          {
+            "id": "1871"
+          },
+          {
+            "id": "5771"
+          },
+          {
+            "id": "5051"
+          },
+          {
+            "id": "1891"
+          },
+          {
+            "id": "5171"
+          }
+        ],
+        "count": 186,
+        "lineupCode": "",
+        "rosterKey": "7|1741|1871|1891|1991|5051|5171|5771",
+        "lineupSize": 7,
+        "mostUsedInitialPack": {
+          "appearanceRate": 0.6209,
+          "count": 113,
+          "id": "140"
+        },
+        "top3Rate": 0.2742,
+        "variantCount": 4,
+        "statisticsScope": "allPlayers",
+        "heroes": [
+          {
+            "name": "虞姬",
+            "id": "1741"
+          },
+          {
+            "name": "东皇太一",
+            "id": "1871"
+          },
+          {
+            "name": "鬼谷子",
+            "id": "1891"
+          },
+          {
+            "name": "公孙离",
+            "id": "1991"
+          },
+          {
+            "name": "瑶",
+            "id": "5051"
+          },
+          {
+            "name": "大司命",
+            "id": "5171"
+          },
+          {
+            "name": "少司缘",
+            "id": "5771"
+          }
+        ],
+        "lineupKey": "7|1741|1871|1891|1991|5051|5171|5771",
+        "rosterCount": 53,
+        "firstRate": 0.0484
+      },
+      {
+        "groupingMode": "rosterSimilarity",
+        "recommendedUnits": [
+          {
+            "avgLevel": 15.1093,
+            "recommendationCount": 1,
+            "appearanceRate": 1,
+            "threeItemRate": 0.0055,
+            "itemIds": [
+              "643103",
+              "643304",
+              "643803"
+            ],
+            "count": 183,
+            "heroId": "1741",
+            "awakenedRate": 0.9727,
+            "recommendationType": "three_item"
+          },
+          {
+            "avgLevel": 5.8852,
+            "recommendationCount": 14,
+            "appearanceRate": 1,
+            "threeItemRate": 0,
+            "itemIds": [
+              "42101"
+            ],
+            "count": 183,
+            "heroId": "1891",
+            "awakenedRate": 0.0109,
+            "recommendationType": "single_item"
+          },
+          {
+            "avgLevel": 6.0492,
+            "recommendationCount": 17,
+            "appearanceRate": 1,
+            "threeItemRate": 0,
+            "itemIds": [
+              "42101"
+            ],
+            "count": 183,
+            "heroId": "5051",
+            "awakenedRate": 0.0219,
+            "recommendationType": "single_item"
+          },
+          {
+            "avgLevel": 5.8525,
+            "recommendationCount": 0,
+            "appearanceRate": 1,
+            "threeItemRate": 0,
+            "itemIds": [],
+            "count": 183,
+            "heroId": "5771",
+            "awakenedRate": 0.0109,
+            "recommendationType": "none"
+          }
+        ],
+        "appearanceRate": 0.0125,
+        "avgPlacement": 5.4809,
+        "commanders": [
+          {
+            "appearanceRate": 0.1585,
+            "name": "嬴律",
+            "count": 29,
+            "id": "43"
+          },
+          {
+            "appearanceRate": 0.1148,
+            "name": "常小娥",
+            "count": 21,
+            "id": "24"
+          },
+          {
+            "appearanceRate": 0.1093,
+            "name": "镜",
+            "count": 20,
+            "id": "21"
+          }
+        ],
+        "coreHeroes": [
+          {
+            "id": "1741"
+          },
+          {
+            "id": "5051"
+          },
+          {
+            "id": "1891"
+          },
+          {
+            "id": "5771"
+          }
+        ],
+        "count": 183,
+        "lineupCode": "",
+        "rosterKey": "4|1741|1891|5051|5771",
+        "lineupSize": 4,
+        "mostUsedInitialPack": {
+          "appearanceRate": 0.9699,
+          "count": 161,
+          "id": "159"
+        },
+        "top3Rate": 0.0328,
+        "variantCount": 1,
+        "statisticsScope": "allPlayers",
+        "heroes": [
+          {
+            "name": "虞姬",
+            "id": "1741"
+          },
+          {
+            "name": "鬼谷子",
+            "id": "1891"
+          },
+          {
+            "name": "瑶",
+            "id": "5051"
+          },
+          {
+            "name": "少司缘",
+            "id": "5771"
+          }
+        ],
+        "lineupKey": "4|1741|1891|5051|5771",
+        "rosterCount": 159,
+        "firstRate": 0.0055
+      },
+      {
+        "groupingMode": "rosterSimilarity",
+        "recommendedUnits": [
+          {
+            "avgLevel": 708.1374,
+            "recommendationCount": 11,
+            "appearanceRate": 1,
+            "threeItemRate": 0.6923,
+            "itemIds": [
+              "643501",
+              "643502",
+              "643703"
+            ],
+            "count": 182,
+            "heroId": "1871",
+            "awakenedRate": 0.9231,
+            "recommendationType": "three_item"
+          },
+          {
+            "avgLevel": 625.3242,
+            "recommendationCount": 10,
+            "appearanceRate": 1,
+            "threeItemRate": 0.5549,
+            "itemIds": [
+              "643207",
+              "643403",
+              "643603"
+            ],
+            "count": 182,
+            "heroId": "5051",
+            "awakenedRate": 0.967,
+            "recommendationType": "three_item"
+          },
+          {
+            "avgLevel": 905.2033,
+            "recommendationCount": 6,
+            "appearanceRate": 1,
+            "threeItemRate": 0.9066,
+            "itemIds": [
+              "643304",
+              "643803",
+              "810250"
+            ],
+            "count": 182,
+            "heroId": "5061",
+            "awakenedRate": 0.9835,
+            "recommendationType": "three_item"
+          },
+          {
+            "avgLevel": 432.8132,
+            "recommendationCount": 61,
+            "appearanceRate": 1,
+            "threeItemRate": 0.0495,
+            "itemIds": [
+              "42101"
+            ],
+            "count": 182,
+            "heroId": "1861",
+            "awakenedRate": 0.3571,
+            "recommendationType": "single_item"
+          },
+          {
+            "avgLevel": 582.3297,
+            "recommendationCount": 91,
+            "appearanceRate": 1,
+            "threeItemRate": 0.1044,
+            "itemIds": [
+              "42101"
+            ],
+            "count": 182,
+            "heroId": "1891",
+            "awakenedRate": 0.6429,
+            "recommendationType": "single_item"
+          },
+          {
+            "avgLevel": 594.4231,
+            "recommendationCount": 0,
+            "appearanceRate": 1,
+            "threeItemRate": 0.2912,
+            "itemIds": [],
+            "count": 182,
+            "heroId": "1741",
+            "awakenedRate": 0.956,
+            "recommendationType": "none"
+          },
+          {
+            "avgLevel": 507.3974,
+            "recommendationCount": 0,
+            "appearanceRate": 0.8571,
+            "threeItemRate": 0.5256,
+            "itemIds": [],
+            "count": 156,
+            "heroId": "1231",
+            "awakenedRate": 0.4615,
+            "recommendationType": "none"
+          },
+          {
+            "avgLevel": 566.6835,
+            "recommendationCount": 0,
+            "appearanceRate": 0.4341,
+            "threeItemRate": 0.4937,
+            "itemIds": [],
+            "count": 79,
+            "heroId": "1991",
+            "awakenedRate": 0.4937,
+            "recommendationType": "none"
+          }
+        ],
+        "appearanceRate": 0.0124,
+        "avgPlacement": 2.489,
+        "commanders": [
+          {
+            "appearanceRate": 0.1593,
+            "name": "常小娥",
+            "count": 29,
+            "id": "24"
+          },
+          {
+            "appearanceRate": 0.1209,
+            "name": "嬴律",
+            "count": 22,
+            "id": "43"
+          },
+          {
+            "appearanceRate": 0.0934,
+            "name": "镜",
+            "count": 17,
+            "id": "21"
+          }
+        ],
+        "coreHeroes": [
+          {
+            "id": "5061"
+          },
+          {
+            "id": "1871"
+          },
+          {
+            "id": "5051"
+          },
+          {
+            "id": "1741"
+          },
+          {
+            "id": "1891"
+          },
+          {
+            "id": "1231"
+          },
+          {
+            "id": "1861"
+          }
+        ],
+        "count": 182,
+        "lineupCode": "",
+        "rosterKey": "8|1231|1741|1861|1871|1891|1991|5051|5061",
+        "lineupSize": 8,
+        "mostUsedInitialPack": {
+          "appearanceRate": 0.9415,
+          "count": 161,
+          "id": "120"
+        },
+        "top3Rate": 0.7747,
+        "variantCount": 4,
+        "statisticsScope": "allPlayers",
+        "heroes": [
+          {
+            "name": "吕布",
+            "id": "1231"
+          },
+          {
+            "name": "虞姬",
+            "id": "1741"
+          },
+          {
+            "name": "太乙真人",
+            "id": "1861"
+          },
+          {
+            "name": "东皇太一",
+            "id": "1871"
+          },
+          {
+            "name": "鬼谷子",
+            "id": "1891"
+          },
+          {
+            "name": "公孙离",
+            "id": "1991"
+          },
+          {
+            "name": "瑶",
+            "id": "5051"
+          },
+          {
+            "name": "云中君",
+            "id": "5061"
+          }
+        ],
+        "lineupKey": "8|1231|1741|1861|1871|1891|1991|5051|5061",
+        "rosterCount": 53,
+        "firstRate": 0.2857
+      },
+      {
+        "groupingMode": "rosterSimilarity",
+        "recommendedUnits": [
+          {
+            "avgLevel": 370.36,
+            "recommendationCount": 2,
+            "appearanceRate": 1,
+            "threeItemRate": 0.4114,
+            "itemIds": [
+              "641010",
+              "643301",
+              "643703"
+            ],
+            "count": 175,
+            "heroId": "1931",
+            "awakenedRate": 0.84,
+            "recommendationType": "three_item"
+          },
+          {
+            "avgLevel": 386.8862,
+            "recommendationCount": 3,
+            "appearanceRate": 0.7029,
+            "threeItemRate": 0.3333,
+            "itemIds": [
+              "643304",
+              "643703",
+              "643803"
+            ],
+            "count": 123,
+            "heroId": "5021",
+            "awakenedRate": 0.439,
+            "recommendationType": "three_item"
+          },
+          {
+            "avgLevel": 240.7117,
+            "recommendationCount": 3,
+            "appearanceRate": 0.6343,
+            "threeItemRate": 0.3153,
+            "itemIds": [
+              "643703",
+              "643705",
+              "643803"
+            ],
+            "count": 111,
+            "heroId": "1961",
+            "awakenedRate": 0.8378,
+            "recommendationType": "three_item"
+          },
+          {
+            "avgLevel": 316.3771,
+            "recommendationCount": 16,
+            "appearanceRate": 1,
+            "threeItemRate": 0.08,
+            "itemIds": [
+              "643208"
+            ],
+            "count": 175,
+            "heroId": "1751",
+            "awakenedRate": 0.8743,
+            "recommendationType": "single_item"
+          },
+          {
+            "avgLevel": 385.0171,
+            "recommendationCount": 13,
+            "appearanceRate": 1,
+            "threeItemRate": 0.16,
+            "itemIds": [
+              "643404"
+            ],
+            "count": 175,
+            "heroId": "1941",
+            "awakenedRate": 0.88,
+            "recommendationType": "single_item"
+          },
+          {
+            "avgLevel": 319.4857,
+            "recommendationCount": 0,
+            "appearanceRate": 1,
+            "threeItemRate": 0.0514,
+            "itemIds": [],
+            "count": 175,
+            "heroId": "5091",
+            "awakenedRate": 0.8743,
+            "recommendationType": "none"
+          },
+          {
+            "avgLevel": 268.0976,
+            "recommendationCount": 0,
+            "appearanceRate": 0.7029,
+            "threeItemRate": 0.0407,
+            "itemIds": [],
+            "count": 123,
+            "heroId": "5271",
+            "awakenedRate": 0.6504,
+            "recommendationType": "none"
+          }
+        ],
+        "appearanceRate": 0.012,
+        "avgPlacement": 4.1429,
+        "commanders": [
+          {
+            "appearanceRate": 0.1714,
+            "name": "嬴律",
+            "count": 30,
+            "id": "43"
+          },
+          {
+            "appearanceRate": 0.1086,
+            "name": "常小娥",
+            "count": 19,
+            "id": "24"
+          },
+          {
+            "appearanceRate": 0.0914,
+            "name": "白歌",
+            "count": 16,
+            "id": "33"
+          }
+        ],
+        "coreHeroes": [
+          {
+            "id": "5021"
+          },
+          {
+            "id": "1941"
+          },
+          {
+            "id": "1931"
+          },
+          {
+            "id": "5091"
+          },
+          {
+            "id": "1751"
+          },
+          {
+            "id": "5271"
+          },
+          {
+            "id": "1961"
+          }
+        ],
+        "count": 175,
+        "lineupCode": "",
+        "rosterKey": "7|1751|1931|1941|1961|5021|5091|5271",
+        "lineupSize": 7,
+        "mostUsedInitialPack": {
+          "appearanceRate": 0.5238,
+          "count": 88,
+          "id": "154"
+        },
+        "top3Rate": 0.3029,
+        "variantCount": 6,
+        "statisticsScope": "allPlayers",
+        "heroes": [
+          {
+            "name": "钟馗",
+            "id": "1751"
+          },
+          {
+            "name": "铠",
+            "id": "1931"
+          },
+          {
+            "name": "苏烈",
+            "id": "1941"
+          },
+          {
+            "name": "百里守约",
+            "id": "1961"
+          },
+          {
+            "name": "裴擒虎",
+            "id": "5021"
+          },
+          {
+            "name": "盾山",
+            "id": "5091"
+          },
+          {
+            "name": "蒙恬",
+            "id": "5271"
+          }
+        ],
+        "lineupKey": "7|1751|1931|1941|1961|5021|5091|5271",
+        "rosterCount": 30,
+        "firstRate": 0.12
+      }
+    ]
+  },
+  "success": true
+}
