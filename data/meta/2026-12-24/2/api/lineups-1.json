@@ -1,0 +1,176 @@
+{
+  "code": 1,
+  "message": "",
+  "data": {
+    "sampleCount": 1620,
+    "groupingMode": "rosterSimilarity",
+    "statisticsScope": "allPlayers",
+    "total": 1,
+    "pageSize": 20,
+    "page": 1,
+    "lineups": [
+      {
+        "groupingMode": "rosterSimilarity",
+        "recommendedUnits": [
+          {
+            "avgLevel": 328.9474,
+            "recommendationCount": 10,
+            "appearanceRate": 0.9828,
+            "threeItemRate": 0.807,
+            "itemIds": [
+              "641016",
+              "643402",
+              "643802"
+            ],
+            "count": 57,
+            "heroId": "1411",
+            "awakenedRate": 0.9649,
+            "recommendationType": "three_item"
+          },
+          {
+            "avgLevel": 406.7027,
+            "recommendationCount": 3,
+            "appearanceRate": 0.6379,
+            "threeItemRate": 0.6757,
+            "itemIds": [
+              "641010",
+              "641016",
+              "643705"
+            ],
+            "count": 37,
+            "heroId": "1231",
+            "awakenedRate": 0.7027,
+            "recommendationType": "three_item"
+          },
+          {
+            "avgLevel": 326.1897,
+            "recommendationCount": 9,
+            "appearanceRate": 1,
+            "threeItemRate": 0.069,
+            "itemIds": [
+              "643603"
+            ],
+            "count": 58,
+            "heroId": "1841",
+            "awakenedRate": 0.9828,
+            "recommendationType": "single_item"
+          },
+          {
+            "avgLevel": 337.2105,
+            "recommendationCount": 3,
+            "appearanceRate": 0.9828,
+            "threeItemRate": 0.1579,
+            "itemIds": [
+              "641010"
+            ],
+            "count": 57,
+            "heroId": "1281",
+            "awakenedRate": 0.9649,
+            "recommendationType": "single_item"
+          },
+          {
+            "avgLevel": 262.3393,
+            "recommendationCount": 0,
+            "appearanceRate": 0.9655,
+            "threeItemRate": 0.1071,
+            "itemIds": [],
+            "count": 56,
+            "heroId": "1271",
+            "awakenedRate": 0.8214,
+            "recommendationType": "none"
+          },
+          {
+            "avgLevel": 227.3636,
+            "recommendationCount": 0,
+            "appearanceRate": 0.9483,
+            "threeItemRate": 0.0364,
+            "itemIds": [],
+            "count": 55,
+            "heroId": "1061",
+            "awakenedRate": 0.8,
+            "recommendationType": "none"
+          }
+        ],
+        "appearanceRate": 0.2148,
+        "avgPlacement": 3.1724,
+        "commanders": [
+          {
+            "appearanceRate": 0.6207,
+            "name": "白歌",
+            "count": 36,
+            "id": "33"
+          },
+          {
+            "appearanceRate": 0.2414,
+            "name": "镜",
+            "count": 14,
+            "id": "21"
+          },
+          {
+            "appearanceRate": 0.0345,
+            "name": "嬴律",
+            "count": 2,
+            "id": "43"
+          }
+        ],
+        "coreHeroes": [
+          {
+            "id": "1231"
+          },
+          {
+            "id": "1281"
+          },
+          {
+            "id": "1411"
+          },
+          {
+            "id": "1841"
+          },
+          {
+            "id": "1271"
+          },
+          {
+            "id": "1061"
+          }
+        ],
+        "count": 58,
+        "lineupCode": "1",
+        "rosterKey": "6|1061|1231|1271|1281|1411|1841",
+        "lineupSize": 6,
+        "top3Rate": 0.5517,
+        "variantCount": 14,
+        "statisticsScope": "allPlayers",
+        "heroes": [
+          {
+            "name": "小乔",
+            "id": "1061"
+          },
+          {
+            "name": "吕布",
+            "id": "1231"
+          },
+          {
+            "name": "甄姬",
+            "id": "1271"
+          },
+          {
+            "name": "曹操",
+            "id": "1281"
+          },
+          {
+            "name": "貂蝉",
+            "id": "1411"
+          },
+          {
+            "name": "蔡文姬",
+            "id": "1841"
+          }
+        ],
+        "lineupKey": "6|1061|1231|1271|1281|1411|1841",
+        "rosterCount": 13,
+        "firstRate": 0.2759
+      }
+    ]
+  },
+  "success": true
+}
